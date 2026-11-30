@@ -17,7 +17,7 @@ url: https://dev.classmethod.jp/articles/amazon-cognito-plus-sla-99-99/
 
 ## 概要
 
-Amazon Cognito の Plus 機能プランの SLA が 99.9% から 99.99% に引き上げられました。update-user-pool を1回実行するだけで、UserPoolTier が ESSENTIALS から PLUS に変わりました。
+Amazon Cognito の Plus 機能プランの SLA が 99.9% から 99.99% に上がりました。update-user-pool を1回実行するだけで、UserPoolTier が ESSENTIALS から PLUS に変わりました。
 
 ---
 

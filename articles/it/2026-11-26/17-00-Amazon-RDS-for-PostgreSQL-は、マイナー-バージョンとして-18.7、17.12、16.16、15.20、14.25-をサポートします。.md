@@ -17,7 +17,7 @@ url: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18
 
 ## 概要
 
-Amazon Relational Database Service (RDS) for PostgreSQL は、最新のマイナー バージョンである 18.7、17.12、16.16、15.20、14.25 をサポートします。以前の PostgreSQL バージョンに含まれる脆弱性情報（CVEs）に対処し、PostgreSQL コミュニティによるバグ修正と改善の恩恵を受けるため、最新のマイナーバージョンへアップグレードすることをお勧めします。
+<Amazon Relational Database Service (RDS) for PostgreSQL> は現在、最新のマイナー バージョン 18.7、17.12、16.16、15.20、14.25 をサポートしています。以前の PostgreSQL バージョンにある脆弱性情報（Common Vulnerabilities and Exposures: CVE）に対処するため、最新のマイナーバージョンへアップグレードすることをお勧めします。また、PostgreSQL コミュニティによって追加された不具合修正や改善の恩恵を受けることができます。
 
 データベースをアップグレードできます。
 

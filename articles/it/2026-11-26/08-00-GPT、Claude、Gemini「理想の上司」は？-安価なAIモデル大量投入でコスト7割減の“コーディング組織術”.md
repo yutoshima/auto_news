@@ -17,7 +17,7 @@ url: https://atmarkit.itmedia.co.jp/ait/articles/2611/26/news038.html
 
 ## 概要
 
-Cohereは、AIコーディングエージェントのチーム編成を検証した結果を公開した。評価には「GPT-5.6」の3モデルである「Sol」「Terra」「Luna」を用いたものと、「GPT-5.6」を「Claude Opus 4.8」「Claude Opus 4.7」「Claude Haiku 4.5」「Gemini 3.7 Flash」「Gemini 3.8 Flash」と比較するものがある。
+Cohereは、AIコーディングエージェントのチーム編成を検証した結果を公開しました。評価には「GPT-5.6」の3モデル「Sol」「Terra」「Luna」を用いたものと、「GPT-5.6」を「Claude Opus 4.8」「Claude Opus 4.7」「Claude Haiku 4.5」「Gemini 3.7 Flash」「Gemini 3.8 Flash」と比較するものが含まれています。
 
 ---
 

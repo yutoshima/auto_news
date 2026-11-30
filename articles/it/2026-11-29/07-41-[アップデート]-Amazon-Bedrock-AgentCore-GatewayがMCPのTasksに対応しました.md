@@ -17,7 +17,7 @@ url: https://dev.classmethod.jp/articles/agentcore-gateway-mcp-tasks/
 
 ## 概要
 
-Amazon Bedrock AgentCoreのGatewayが、2026年10月にMCPのTasks拡張に対応しました！！
+Amazon Bedrock AgentCoreのGatewayが2026年10月にMCPのTasks拡張に対応していました！！
 
 ---
 

@@ -17,7 +17,7 @@ url: https://electrek.co/2026/11/25/chargepoint-and-pistenbully-have-a-charging-
 
 ## 概要
 
-スキー場で充電する次の電気自動車は、あなたのトレイルを整備した車かもしれません。ChargePointは、ゲレンデ整備車PistenBullyを手掛けるドイツ企業Kässbohrerと提携し、ヨーロッパと北米のスキーリゾートや室内スキー施設に充電設備を導入します。
+スキーリゾートに充電される次の電気自動車は、あなたのゲレンデを整備した人かもしれません。ChargePointは、PistenBullyの雪運搬車を作るドイツの企業 Kässbohrer と提携し、ヨーロッパと北米のスキーリゾートおよび室内スキー施設に充電設備を提供します。
 
 ---
 

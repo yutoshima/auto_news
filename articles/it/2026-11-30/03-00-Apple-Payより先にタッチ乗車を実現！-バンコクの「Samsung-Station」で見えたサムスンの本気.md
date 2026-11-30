@@ -17,8 +17,6 @@ url: https://ascii.jp/elem/000/004/454/4454408/?rss
 
 ## 概要
 
-以下が自然な日本語訳です。
-
 バンコクの中心・サイアム駅が「Samsung Station」化！階段から駅名標まで「Galaxy Z Fold8」シリーズ一色に染まった圧巻の光景を現地レポート。Apple Payに先駆けたSamsung Walletでのタッチ乗車や、車両と連動するサイネージの仕掛けも紹介します。
 
 ---

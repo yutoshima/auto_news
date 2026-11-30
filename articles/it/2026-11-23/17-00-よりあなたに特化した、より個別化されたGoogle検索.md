@@ -17,7 +17,7 @@ url: https://blog.google/products-and-platforms/products/search/google-search-pe
 
 ## 概要
 
-「パーソナル・インテリジェンス」というテキストが入ったGoogle検索バーで、Google Wallet、Google Drive、GMail、Google Photos、Google Calendar、Google Gのロゴアイコンに囲まれている。
+「Personal Intelligence」というテキストが、Google Wallet、Google Drive、GMail、Google Photos、Google Calendar、Google G ロゴのアイコンに囲まれた Google 検索バー
 
 ---
 

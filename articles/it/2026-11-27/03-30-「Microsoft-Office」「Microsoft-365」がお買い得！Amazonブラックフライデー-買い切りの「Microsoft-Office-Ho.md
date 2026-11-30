@@ -1,5 +1,5 @@
 ---
-title: "「Microsoft Office」「Microsoft 365」がお買い得！Amazonブラックフライデー　買い切りの「Microsoft Office Home ＆ Business 2024」が3万5623円\n\n日本語訳: お買い得情報「Microsoft Office」「Microsoft 365」Amazonブラックフライデー。買い切り版の「Microsoft Office Home & Business 2024」が35,623円。"
+title: "「Microsoft Office」「Microsoft 365」がお買い得！Amazonブラックフライデー　買い切りの「Microsoft Office Home ＆ Business 2024」が3万5623円"
 source: "INTERNET Watch"
 category: "it"
 published: 2026-11-27T03:30:00
@@ -7,8 +7,6 @@ url: https://internet.watch.impress.co.jp/docs/shopping/2159843.html
 ---
 
 # 「Microsoft Office」「Microsoft 365」がお買い得！Amazonブラックフライデー　買い切りの「Microsoft Office Home ＆ Business 2024」が3万5623円
-
-日本語訳: お買い得情報「Microsoft Office」「Microsoft 365」Amazonブラックフライデー。買い切り版の「Microsoft Office Home & Business 2024」が35,623円。
 
 ## メタデータ
 

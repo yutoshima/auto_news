@@ -9,7 +9,7 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-17"
+    "last_seen": "2026-12-04"
   },
   "ConardLi/garden-skills": {
     "first_seen": "2026-11-06",
@@ -50,6 +50,10 @@
   "HKUDS/DeepTutor": {
     "first_seen": "2026-10-28",
     "last_seen": "2026-11-01"
+  },
+  "Infisical/infisical": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
   },
   "JetBrains/thinkrail": {
     "first_seen": "2026-10-26",
@@ -125,7 +129,7 @@
   },
   "TauricResearch/TradingAgents": {
     "first_seen": "2026-10-26",
-    "last_seen": "2026-10-27"
+    "last_seen": "2026-12-04"
   },
   "Tencent/LoopForge": {
     "first_seen": "2026-11-15",
@@ -146,6 +150,10 @@
   "Tracer-Cloud/opensre": {
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-03"
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
   },
   "Usagi-org/ai-goofish-monitor": {
     "first_seen": "2026-11-04",
@@ -178,6 +186,10 @@
   "alibaba/open-code-review": {
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-18"
+  },
+  "andrewyng/openworker": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
   },
   "angular/angular": {
     "first_seen": "2026-11-07",
@@ -227,6 +239,10 @@
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-02"
   },
+  "bitcoin/bitcoin": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
   "block/buzz": {
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-14"
@@ -253,7 +269,7 @@
   },
   "cursor/plugins": {
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
   },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-10-26",
@@ -409,7 +425,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-11-11"
+    "last_seen": "2026-12-04"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -543,6 +559,10 @@
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-11"
   },
+  "ravindu644/Droidspaces-OSS": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
+  },
   "react/react": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07"
@@ -598,6 +618,10 @@
   "thedotmack/claude-mem": {
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-05"
+  },
+  "thesysdev/openui": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",

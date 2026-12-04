@@ -17,7 +17,7 @@ url: https://cloud.google.com/blog/products/databases/alloydb-scann-index-automa
 
 ## 概要
 
-検索性能を犠牲にせずに、リトリーバル拡張生成（RAG）アプリケーションをスケールさせることは可能です。ScaNN index in AlloyDBは、Google Researchの最先端ベクトルインデックスを直接取り込み、
+あなたの検索エンジン性能を妥協することなく、リトリーバルを拡張することができます。AlloyDBの ScaNN インデックスは、Google Research の最先端ベクトルインデックス技術を直接取り入れています
 
 ---
 

@@ -17,7 +17,7 @@ url: https://pc.watch.impress.co.jp/docs/news/2162041.html
 
 ## 概要
 
-MSIは、NVIDIA RTX Sparkを搭載したミニPC「EdgeMesa N AI+ X-017JP」「EdgeMesa N AI+ X-018JP」を12月11日に発売します。価格はオープンプライスです。
+MSIは、NVIDIA RTX Sparkを搭載したミニPC「EdgeMesa N AI+ X-017JP」、「EdgeMesa N AI+ X-018JP」を12月11日に発売する。価格はオープンプライス。
 
 ---
 

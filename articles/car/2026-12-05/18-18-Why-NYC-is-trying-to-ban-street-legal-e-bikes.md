@@ -17,7 +17,7 @@ url: https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bike
 
 ## 概要
 
-<div class="feat-image"><img src="https://electrek.co/wp-content/uploads/sites/3/2025/07/NYC-bike-street-header.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal.</p>
+<div class="feat-image"><img src="https://electrek.co/wp-content/uploads/sites/3/2026/12/nyc-new-york-delivery-e-bike-header-1.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal.</p>
 
 
 

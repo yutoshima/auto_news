@@ -17,8 +17,8 @@ url: https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2
 
 ## 概要
 
-最も電化しやすい内陸輸送船が、始めるのに適したものとは限らない。短い港間シャトルは馴染みのあるターミナルへ戻り、比較的少ないエネルギーを消費し、控えめな充電設備で済む。主要港間を走る大きなバージ船は、より大きなバッテリーと、より綿密な調整を要する。しかし私のモデル化では、… [続く]</p>
-<p>ポスト <a href="https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2-8-times-the-diesel-for-e200000-more/">A Busier Elect
+<p>The easiest inland freight vessel to electrify may be the wrong one to start with. A short port shuttle returns to familiar terminals, consumes relatively little energy and needs modest charging arrangements. A barge working between major ports needs larger batteries and more careful coordination. Yet my modeling finds that   ... [continued]</p>
+<p>The post <a href="https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2-8-times-the-diesel-for-e200000-more/">A Busier Elect
 
 ---
 

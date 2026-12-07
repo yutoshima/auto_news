@@ -9,15 +9,15 @@
   },
   "ArnasDon/wacrm": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-07"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "ConardLi/garden-skills": {
     "first_seen": "2026-11-06",
@@ -61,7 +61,7 @@
   },
   "Infisical/infisical": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "JetBrains/thinkrail": {
     "first_seen": "2026-10-26",
@@ -105,7 +105,7 @@
   },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -130,6 +130,10 @@
   "Renhuai123/ziwei-doushu": {
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-02"
+  },
+  "RinDig/icm-architect": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07"
   },
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-10-24",
@@ -205,7 +209,7 @@
   },
   "andrewyng/openworker": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-07"
   },
   "angular/angular": {
     "first_seen": "2026-11-07",
@@ -257,7 +261,7 @@
   },
   "bitcoin/bitcoin": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "block/buzz": {
     "first_seen": "2026-11-14",
@@ -395,6 +399,10 @@
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25"
   },
+  "jesdga95/basalt": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07"
+  },
   "jingyaogong/minimind": {
     "first_seen": "2026-11-18",
     "last_seen": "2026-12-03"
@@ -405,7 +413,7 @@
   },
   "jundot/omlx": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "kajisho5/ffmpeg-skill": {
     "first_seen": "2026-11-17",
@@ -645,7 +653,7 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
@@ -665,7 +673,7 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-07"
   },
   "vercel-labs/agent-browser": {
     "first_seen": "2026-11-06",

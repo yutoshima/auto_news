@@ -13,11 +13,11 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "ConardLi/garden-skills": {
     "first_seen": "2026-11-06",
@@ -61,7 +61,7 @@
   },
   "Infisical/infisical": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "JetBrains/thinkrail": {
     "first_seen": "2026-10-26",
@@ -105,7 +105,7 @@
   },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -133,7 +133,7 @@
   },
   "RinDig/icm-architect": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-10-24",
@@ -247,6 +247,10 @@
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19"
   },
+  "avelino/awesome-go": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
   "aws/agent-toolkit-for-aws": {
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25"
@@ -261,7 +265,7 @@
   },
   "bitcoin/bitcoin": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "block/buzz": {
     "first_seen": "2026-11-14",
@@ -326,6 +330,10 @@
   "firecrawl/firecrawl": {
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-03"
+  },
+  "flectar/mail": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
   },
   "floci-io/floci": {
     "first_seen": "2026-11-04",
@@ -395,13 +403,17 @@
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-03"
   },
+  "jackwener/OpenCLI": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
   "jbiaojerry/ebook-treasure-chest": {
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25"
   },
   "jesdga95/basalt": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "jingyaogong/minimind": {
     "first_seen": "2026-11-18",
@@ -413,7 +425,7 @@
   },
   "jundot/omlx": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "kajisho5/ffmpeg-skill": {
     "first_seen": "2026-11-17",
@@ -435,6 +447,10 @@
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-15"
   },
+  "lukasz-madon/awesome-remote-job": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
   "luongnv89/claude-howto": {
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25"
@@ -446,6 +462,10 @@
   "macro-inc/macro": {
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-31"
+  },
+  "magnitudedev/magnitude": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
   },
   "makecindy/cindy": {
     "first_seen": "2026-10-25",
@@ -653,7 +673,7 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
@@ -671,9 +691,13 @@
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-17"
   },
+  "tt-a1i/archify": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-08"
   },
   "vercel-labs/agent-browser": {
     "first_seen": "2026-11-06",

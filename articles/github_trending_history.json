@@ -13,11 +13,11 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "ConardLi/garden-skills": {
     "first_seen": "2026-11-06",
@@ -133,7 +133,7 @@
   },
   "RinDig/icm-architect": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-10-24",
@@ -209,7 +209,7 @@
   },
   "andrewyng/openworker": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-09"
   },
   "angular/angular": {
     "first_seen": "2026-11-07",
@@ -307,6 +307,10 @@
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-09"
   },
+  "elastic/elasticsearch": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "elayadesign/ai-design-skills": {
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-30"
@@ -339,6 +343,10 @@
     "first_seen": "2026-11-04",
     "last_seen": "2026-11-06"
   },
+  "fluxcd/flux2": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "garrytan/gbrain": {
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-10"
@@ -367,6 +375,10 @@
     "first_seen": "2026-10-27",
     "last_seen": "2026-10-28"
   },
+  "goharbor/harbor": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "google-deepmind/mujoco": {
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-11"
@@ -387,9 +399,17 @@
     "first_seen": "2026-11-06",
     "last_seen": "2026-11-08"
   },
+  "grafana/loki": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "harry0703/MoneyPrinterTurbo": {
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-05"
+  },
+  "helm/helm": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
   },
   "hmjz100/LinkSwift": {
     "first_seen": "2026-10-29",
@@ -405,7 +425,7 @@
   },
   "jackwener/OpenCLI": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "jbiaojerry/ebook-treasure-chest": {
     "first_seen": "2026-10-25",
@@ -413,7 +433,7 @@
   },
   "jesdga95/basalt": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "jingyaogong/minimind": {
     "first_seen": "2026-11-18",
@@ -465,7 +485,7 @@
   },
   "magnitudedev/magnitude": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "makecindy/cindy": {
     "first_seen": "2026-10-25",
@@ -533,7 +553,7 @@
   },
   "nodejs/node": {
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-13"
+    "last_seen": "2026-12-09"
   },
   "nushell/nushell": {
     "first_seen": "2026-11-07",
@@ -591,9 +611,13 @@
     "first_seen": "2026-11-13",
     "last_seen": "2026-11-13"
   },
+  "prettier/prettier": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "prometheus/prometheus": {
     "first_seen": "2026-11-07",
-    "last_seen": "2026-11-08"
+    "last_seen": "2026-12-09"
   },
   "public-apis/public-apis": {
     "first_seen": "2026-11-02",
@@ -607,6 +631,10 @@
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07"
   },
+  "rancher/rancher": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "ranxianglei/billion-context": {
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-11"
@@ -619,6 +647,10 @@
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07"
   },
+  "rohitg00/ai-engineering-from-scratch": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
+  },
   "rust-lang/rust": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07"
@@ -626,6 +658,10 @@
   "ruvnet/RuView": {
     "first_seen": "2026-10-29",
     "last_seen": "2026-11-10"
+  },
+  "ruvnet/ruflo": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
   },
   "scenario-labs/skills": {
     "first_seen": "2026-11-05",
@@ -673,7 +709,7 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
@@ -697,7 +733,7 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "vercel-labs/agent-browser": {
     "first_seen": "2026-11-06",
@@ -722,6 +758,10 @@
   "zed-industries/zed": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-08"
+  },
+  "zeux/meshoptimizer": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09"
   },
   "zhouxiaoka/autoclip": {
     "first_seen": "2026-11-20",

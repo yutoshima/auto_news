@@ -35,6 +35,10 @@
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-19"
   },
+  "DietrichGebert/ponytail": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
+  },
   "Donchitos/Claude-Code-Game-Studios": {
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-04"
@@ -79,9 +83,17 @@
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-04"
   },
+  "KKKKhazix/khazix-skills": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
+  },
   "Likely7/Veyra-NRVideo": {
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-15"
+  },
+  "MervinPraison/PraisonAI": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
   },
   "MichaelCade/90DaysOfDevOps": {
     "first_seen": "2026-11-05",
@@ -89,7 +101,7 @@
   },
   "MiniMax-AI/minimax-code": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "NVIDIA/OpenShell": {
     "first_seen": "2026-10-24",
@@ -130,6 +142,10 @@
   "Panniantong/Agent-Reach": {
     "first_seen": "2026-10-27",
     "last_seen": "2026-10-27"
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
   },
   "PurpleDoubleD/locally-uncensored": {
     "first_seen": "2026-12-10",
@@ -197,7 +213,7 @@
   },
   "XiaomingX/ai-money-maker-handbook": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "ZhuLinsen/daily_stock_analysis": {
     "first_seen": "2026-11-10",
@@ -301,7 +317,7 @@
   },
   "cloudflare/security-audit-skill": {
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-08"
+    "last_seen": "2026-12-11"
   },
   "coollabsio/coolify": {
     "first_seen": "2026-10-26",
@@ -365,7 +381,7 @@
   },
   "forcedotcom/sf-skills": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "garrytan/gbrain": {
     "first_seen": "2026-11-10",
@@ -433,7 +449,7 @@
   },
   "hindsightai/hindsight": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "hmjz100/LinkSwift": {
     "first_seen": "2026-10-29",
@@ -481,7 +497,7 @@
   },
   "koala73/worldmonitor": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "kornia/kornia": {
     "first_seen": "2026-11-02",
@@ -489,7 +505,7 @@
   },
   "langbot-app/LangBot": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "lightpanda-io/browser": {
     "first_seen": "2026-10-31",
@@ -561,7 +577,7 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "mpv-player/mpv": {
     "first_seen": "2026-11-07",
@@ -787,13 +803,21 @@
     "first_seen": "2026-11-11",
     "last_seen": "2026-11-15"
   },
+  "weave-os/router": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
+  },
   "xiaolai/the-craft-of-selfteaching": {
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-29"
   },
+  "xtool-org/xtool": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11"
+  },
   "zed-industries/gpui": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "zed-industries/zed": {
     "first_seen": "2026-11-07",

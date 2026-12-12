@@ -11,6 +11,10 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-07"
   },
+  "BaaRai/ARTEX": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-09"
@@ -25,7 +29,7 @@
   },
   "CopilotKit/OpenBot": {
     "first_seen": "2026-10-30",
-    "last_seen": "2026-11-13"
+    "last_seen": "2026-12-12"
   },
   "D4Vinci/Scrapling": {
     "first_seen": "2026-11-03",
@@ -37,7 +41,7 @@
   },
   "DietrichGebert/ponytail": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "Donchitos/Claude-Code-Game-Studios": {
     "first_seen": "2026-10-30",
@@ -125,7 +129,7 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-12"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -145,7 +149,7 @@
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "PurpleDoubleD/locally-uncensored": {
     "first_seen": "2026-12-10",
@@ -317,7 +321,7 @@
   },
   "cloudflare/security-audit-skill": {
     "first_seen": "2026-10-24",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "coollabsio/coolify": {
     "first_seen": "2026-10-26",
@@ -497,7 +501,7 @@
   },
   "koala73/worldmonitor": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kornia/kornia": {
     "first_seen": "2026-11-02",
@@ -505,7 +509,7 @@
   },
   "langbot-app/LangBot": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "lightpanda-io/browser": {
     "first_seen": "2026-10-31",
@@ -577,7 +581,7 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "mpv-player/mpv": {
     "first_seen": "2026-11-07",
@@ -783,6 +787,10 @@
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08"
   },
+  "twobirdsfly/Hentai-Park": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-09"
@@ -805,7 +813,7 @@
   },
   "weave-os/router": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "xiaolai/the-craft-of-selfteaching": {
     "first_seen": "2026-10-29",
@@ -817,7 +825,7 @@
   },
   "zed-industries/gpui": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "zed-industries/zed": {
     "first_seen": "2026-11-07",

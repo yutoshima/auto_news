@@ -3,9 +3,13 @@
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26"
   },
+  "AlexsJones/llmfit": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
+  },
   "Alishahryar1/free-claude-code": {
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-14"
   },
   "ArnasDon/wacrm": {
     "first_seen": "2026-12-06",
@@ -55,6 +59,10 @@
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-03"
   },
+  "Genymobile/scrcpy": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
+  },
   "GoogleChrome/modern-web-guidance-src": {
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-16"
@@ -90,6 +98,10 @@
   "KKKKhazix/khazix-skills": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11"
+  },
+  "KeygraphHQ/shannon": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
   },
   "Likely7/Veyra-NRVideo": {
     "first_seen": "2026-11-14",
@@ -129,7 +141,7 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-14"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -222,6 +234,10 @@
   "ZhuLinsen/daily_stock_analysis": {
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-14"
+  },
+  "abhinavxd/libredesk": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
   },
   "addyosmani/agent-skills": {
     "first_seen": "2026-11-11",
@@ -451,6 +467,10 @@
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09"
   },
+  "heygen-com/hyperframes": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
+  },
   "hindsightai/hindsight": {
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-11"
@@ -462,6 +482,10 @@
   "homeassistant-ai/ha-mcp": {
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-12"
+  },
+  "horizon-rust/horizon": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
   },
   "hyprwm/Hyprland": {
     "first_seen": "2026-11-02",
@@ -581,7 +605,7 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-14"
   },
   "mpv-player/mpv": {
     "first_seen": "2026-11-07",
@@ -626,6 +650,14 @@
   "openai/codex-security": {
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-14"
+  },
+  "openai/openai-cookbook": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
+  },
+  "openai/skills": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
   },
   "openssl/openssl": {
     "first_seen": "2026-11-07",
@@ -682,6 +714,10 @@
   "punkpeye/awesome-mcp-servers": {
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19"
+  },
+  "qbittorrent/qBittorrent": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14"
   },
   "rails/rails": {
     "first_seen": "2026-11-07",
@@ -789,7 +825,7 @@
   },
   "twobirdsfly/Hentai-Park": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-14"
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",

@@ -21,7 +21,7 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09"
+    "last_seen": "2026-12-15"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
@@ -141,7 +141,7 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -347,6 +347,10 @@
     "first_seen": "2026-11-18",
     "last_seen": "2026-12-06"
   },
+  "danieldaeschle/rusty-teams": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-27"
@@ -469,7 +473,7 @@
   },
   "heygen-com/hyperframes": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   "hindsightai/hindsight": {
     "first_seen": "2026-12-10",
@@ -485,7 +489,7 @@
   },
   "horizon-rust/horizon": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   "hyprwm/Hyprland": {
     "first_seen": "2026-11-02",
@@ -573,7 +577,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-15"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -605,7 +609,7 @@
   },
   "mksglu/context-mode": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   "mpv-player/mpv": {
     "first_seen": "2026-11-07",
@@ -645,7 +649,7 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-15"
   },
   "openai/codex-security": {
     "first_seen": "2026-11-12",
@@ -654,6 +658,10 @@
   "openai/openai-cookbook": {
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14"
+  },
+  "openai/plugins": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "openai/skills": {
     "first_seen": "2026-12-14",
@@ -769,7 +777,7 @@
   },
   "shiyu-coder/Kronos": {
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-04"
+    "last_seen": "2026-12-15"
   },
   "solidjs/solid": {
     "first_seen": "2026-11-19",
@@ -825,7 +833,7 @@
   },
   "twobirdsfly/Hentai-Park": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",

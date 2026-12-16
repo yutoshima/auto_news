@@ -17,7 +17,7 @@ url: https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipment
 
 ## 概要
 
-Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.
+Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
 
 ---
 

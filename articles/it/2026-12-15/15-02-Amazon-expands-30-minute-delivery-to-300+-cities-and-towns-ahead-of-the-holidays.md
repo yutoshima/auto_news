@@ -17,7 +17,7 @@ url: https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-
 
 ## 概要
 
-The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.
+The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.
 
 ---
 

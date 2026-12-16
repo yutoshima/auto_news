@@ -17,7 +17,7 @@ url: https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai
 
 ## 概要
 
-CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues
+CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
 
 ---
 

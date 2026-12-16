@@ -17,7 +17,7 @@ url: https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-mod
 
 ## 概要
 
-Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.
+Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.
 
 ---
 

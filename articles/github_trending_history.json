@@ -21,7 +21,7 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
@@ -233,7 +233,7 @@
   },
   "Zaneris/passenger": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "ZhuLinsen/daily_stock_analysis": {
     "first_seen": "2026-11-10",
@@ -293,7 +293,7 @@
   },
   "aquasecurity/trivy": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "ashhart/TensorFold": {
     "first_seen": "2026-11-13",
@@ -347,6 +347,10 @@
     "first_seen": "2026-10-24",
     "last_seen": "2026-12-13"
   },
+  "commaai/openpilot": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18"
+  },
   "coollabsio/coolify": {
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26"
@@ -357,7 +361,7 @@
   },
   "danieldaeschle/rusty-teams": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-10-26",
@@ -445,7 +449,7 @@
   },
   "gofiber/fiber": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "goharbor/harbor": {
     "first_seen": "2026-12-09",
@@ -458,6 +462,10 @@
   "google-gemini/gemini-cli": {
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25"
+  },
+  "google-gemini/gemini-skills": {
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18"
   },
   "google-labs-code/stitch-skills": {
     "first_seen": "2026-11-16",
@@ -593,7 +601,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -665,7 +673,7 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-18"
   },
   "openai/codex-security": {
     "first_seen": "2026-11-12",
@@ -677,7 +685,7 @@
   },
   "openai/plugins": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "openai/skills": {
     "first_seen": "2026-12-14",
@@ -789,7 +797,7 @@
   },
   "shanraisshan/claude-code-best-practice": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "sherlock-project/sherlock": {
     "first_seen": "2026-11-08",

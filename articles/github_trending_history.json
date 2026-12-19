@@ -103,6 +103,10 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14"
   },
+  "Leonxlnx/cinetic": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19"
+  },
   "Likely7/Veyra-NRVideo": {
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-15"
@@ -134,6 +138,10 @@
   "NVIDIA/auto-ontology": {
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-07"
+  },
+  "NVIDIA/physicsnemo": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19"
   },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
@@ -293,7 +301,7 @@
   },
   "aquasecurity/trivy": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "ashhart/TensorFold": {
     "first_seen": "2026-11-13",
@@ -349,7 +357,7 @@
   },
   "commaai/openpilot": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "coollabsio/coolify": {
     "first_seen": "2026-10-26",
@@ -394,6 +402,10 @@
   "expo/skills": {
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-31"
+  },
+  "fastrepl/anarlog": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19"
   },
   "figma/mcp-server-guide": {
     "first_seen": "2026-12-06",
@@ -465,7 +477,7 @@
   },
   "google-gemini/gemini-skills": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "google-labs-code/stitch-skills": {
     "first_seen": "2026-11-16",
@@ -601,7 +613,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -673,7 +685,7 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "openai/codex-security": {
     "first_seen": "2026-11-12",
@@ -685,7 +697,7 @@
   },
   "openai/plugins": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "openai/skills": {
     "first_seen": "2026-12-14",
@@ -717,7 +729,7 @@
   },
   "php/php-src": {
     "first_seen": "2026-10-24",
-    "last_seen": "2026-10-24"
+    "last_seen": "2026-12-19"
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-31",
@@ -797,7 +809,7 @@
   },
   "shanraisshan/claude-code-best-practice": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "sherlock-project/sherlock": {
     "first_seen": "2026-11-08",
@@ -863,6 +875,10 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16"
   },
+  "unitycatalog/unitycatalog": {
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19"
+  },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-09"
@@ -877,7 +893,7 @@
   },
   "vllm-project/vllm-ascend": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-19"
   },
   "vorssaint/vorssaint-utils": {
     "first_seen": "2026-11-01",

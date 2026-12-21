@@ -17,7 +17,7 @@ url: https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/
 
 ## 概要
 
-With invisible speakers, nearly 600 microphones, and a keen sense for acoustics, Bugatti developed the sound sound of its new hypercar.
+With invisible speakers and nearly 600 microphones, Bugatti developed a special sound system for its new hypercar.
 
 ---
 

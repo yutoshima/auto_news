@@ -17,7 +17,7 @@ url: https://openai.com/index/norad-tracks-santa-2026
 
 ## 概要
 
-Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>
 
 ---
 

@@ -17,7 +17,7 @@ url: https://openai.com/index/dynamic-weird-machine-programming
 
 ## 概要
 
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>
 
 ---
 

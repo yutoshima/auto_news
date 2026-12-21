@@ -17,7 +17,7 @@ url: https://openai.com/index/the-judgement-bubble
 
 ## 概要
 
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>
 
 ---
 

@@ -17,7 +17,7 @@ url: https://openai.com/index/is-insurance-the-answer
 
 ## 概要
 
-Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>
 
 ---
 

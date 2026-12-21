@@ -17,7 +17,7 @@ url: https://openai.com/index/meet-skydive
 
 ## 概要
 
-Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>
 
 ---
 

@@ -17,7 +17,7 @@ url: https://openai.com/index/enterprise-ai-in-2027
 
 ## 概要
 
-Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>
 
 ---
 

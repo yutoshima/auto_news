@@ -21,7 +21,7 @@ url: https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r
 
 
 
- <a class="more-
+<figure class="w
 
 ---
 

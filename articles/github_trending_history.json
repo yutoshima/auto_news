@@ -27,6 +27,10 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-13"
   },
+  "BerriAI/litellm": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
+  },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-18"
@@ -153,7 +157,7 @@
   },
   "NVIDIA/NOCA": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "NVIDIA/OpenShell": {
     "first_seen": "2026-10-24",
@@ -249,7 +253,7 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-05"
+    "last_seen": "2026-12-25"
   },
   "Tracer-Cloud/opensre": {
     "first_seen": "2026-11-20",
@@ -309,7 +313,7 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "andrewyng/openworker": {
     "first_seen": "2026-12-04",
@@ -331,9 +335,13 @@
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-24"
   },
+  "anthropics/sandbox-runtime": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
+  },
   "anthropics/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-11-11"
+    "last_seen": "2026-12-25"
   },
   "antirez/ds4": {
     "first_seen": "2026-12-20",
@@ -441,7 +449,7 @@
   },
   "earendil-works/pi": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "elastic/elasticsearch": {
     "first_seen": "2026-12-09",
@@ -475,9 +483,13 @@
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-31"
   },
+  "f/prompts.chat": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
+  },
   "fastrepl/anarlog": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-25"
   },
   "figma/mcp-server-guide": {
     "first_seen": "2026-12-06",
@@ -551,6 +563,10 @@
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-11"
   },
+  "google-gemini/demolab": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
+  },
   "google-gemini/gemini-cli": {
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25"
@@ -577,7 +593,7 @@
   },
   "google/skills": {
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-25"
   },
   "grafana/loki": {
     "first_seen": "2026-12-09",
@@ -585,7 +601,7 @@
   },
   "hacksider/Deep-Live-Cam": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-25"
   },
   "harry0703/MoneyPrinterTurbo": {
     "first_seen": "2026-11-05",
@@ -657,7 +673,7 @@
   },
   "kalil0321/reverse-api-engineer": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "karpathy/nanochat": {
     "first_seen": "2026-11-03",
@@ -781,7 +797,7 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "nginx/nginx": {
     "first_seen": "2026-11-20",
@@ -857,7 +873,7 @@
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-11-03"
+    "last_seen": "2026-12-25"
   },
   "pollen-robotics/microduck": {
     "first_seen": "2026-10-25",
@@ -882,6 +898,10 @@
   "punkpeye/awesome-mcp-servers": {
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19"
+  },
+  "pydantic/monty": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
   },
   "pydantic/pydantic": {
     "first_seen": "2026-12-24",
@@ -962,6 +982,10 @@
   "spotify/portal-ai-plugins": {
     "first_seen": "2026-11-04",
     "last_seen": "2026-11-04"
+  },
+  "stablyai/orca": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
   },
   "sveltejs/svelte": {
     "first_seen": "2026-11-17",
@@ -1054,6 +1078,10 @@
   "weave-os/router": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-13"
+  },
+  "x119/OpenIHU": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25"
   },
   "xiaolai/the-craft-of-selfteaching": {
     "first_seen": "2026-10-29",

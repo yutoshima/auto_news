@@ -1,0 +1,24 @@
+---
+title: "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？"
+source: "ITmedia AI+"
+category: "it"
+published: 2026-12-25T22:00:00
+url: https://www.itmedia.co.jp/business/articles/2612/26/news007.html
+---
+
+# NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？
+
+## メタデータ
+
+- **情報源**: ITmedia AI+
+- **カテゴリ**: it
+- **公開日時**: 2026年12月25日 22:00
+- **URL**: [https://www.itmedia.co.jp/business/articles/2612/26/news007.html](https://www.itmedia.co.jp/business/articles/2612/26/news007.html)
+
+## 概要
+
+AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。
+
+---
+
+*この記事は自動収集システムによって保存されました。*

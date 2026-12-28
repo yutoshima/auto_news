@@ -17,7 +17,7 @@ url: https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legi
 
 ## 概要
 
-<p>A new report from the Sabine Center at Columbia University takes underscores crucial gaps in "orphan well" regulation across the US.</p>
+<p>A new report from the Sabine Center at Columbia University underscores crucial gaps in "orphan well" regulation across the US.</p>
 <p>The post <a href="https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/">Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells</a> appeared first on <a href="https://cleantechnica.com">CleanTechnica</a>.</p>
 
 ---

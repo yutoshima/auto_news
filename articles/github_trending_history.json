@@ -1,7 +1,7 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -37,7 +37,7 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-29"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
@@ -197,7 +197,7 @@
   },
   "NVIDIA/warp": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
@@ -221,7 +221,7 @@
   },
   "Panniantong/Agent-Reach": {
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "first_seen": "2026-12-11",
@@ -273,7 +273,7 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "Tracer-Cloud/opensre": {
     "first_seen": "2026-11-20",
@@ -637,7 +637,7 @@
   },
   "google/or-tools": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "google/skills": {
     "first_seen": "2026-11-06",
@@ -761,7 +761,7 @@
   },
   "lusor-ai/lusor": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "lz4/lz4": {
     "first_seen": "2026-11-06",
@@ -897,7 +897,7 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "openhackai/OpenHack": {
     "first_seen": "2026-12-21",
@@ -1017,7 +1017,7 @@
   },
   "sergebulaev/linkedin-skills": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "shadcn/improve": {
     "first_seen": "2026-11-12",
@@ -1074,6 +1074,10 @@
   "thesysdev/openui": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-27"
+  },
+  "thisnick/agent-wechat": {
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
@@ -1157,7 +1161,7 @@
   },
   "yushui2022/Moltskin-Browser": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-29"
   },
   "zed-industries/gpui": {
     "first_seen": "2026-12-10",

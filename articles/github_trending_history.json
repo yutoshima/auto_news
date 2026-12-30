@@ -1,7 +1,7 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -37,7 +37,7 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
@@ -101,7 +101,7 @@
   },
   "HeyPuter/everything": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-30"
   },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
@@ -205,7 +205,7 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-30"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -221,7 +221,7 @@
   },
   "Panniantong/Agent-Reach": {
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "first_seen": "2026-12-11",
@@ -273,7 +273,7 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "Tracer-Cloud/opensre": {
     "first_seen": "2026-11-20",
@@ -687,6 +687,10 @@
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-21"
   },
+  "infiniflow/ragflow": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30"
+  },
   "jackwener/OpenCLI": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-09"
@@ -785,7 +789,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-20"
+    "last_seen": "2026-12-30"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -925,7 +929,7 @@
   },
   "pbakaus/impeccable": {
     "first_seen": "2026-10-25",
-    "last_seen": "2026-11-01"
+    "last_seen": "2026-12-30"
   },
   "php/php-src": {
     "first_seen": "2026-10-24",
@@ -1031,6 +1035,10 @@
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-11"
   },
+  "shinyobjectz/raea": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30"
+  },
   "shiyu-coder/Kronos": {
     "first_seen": "2026-11-02",
     "last_seen": "2026-12-16"
@@ -1077,7 +1085,7 @@
   },
   "thisnick/agent-wechat": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",

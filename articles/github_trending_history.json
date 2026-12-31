@@ -1,7 +1,7 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -37,7 +37,7 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-11-14",
@@ -205,7 +205,7 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
@@ -213,7 +213,7 @@
   },
   "OpenBMB/VoxCPM": {
     "first_seen": "2026-10-24",
-    "last_seen": "2026-10-24"
+    "last_seen": "2026-12-31"
   },
   "Orkas-AI/Orkas": {
     "first_seen": "2026-11-01",
@@ -459,9 +459,13 @@
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26"
   },
+  "coreyhaines31/marketingskills": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31"
+  },
   "cursor/plugins": {
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-31"
   },
   "danieldaeschle/rusty-teams": {
     "first_seen": "2026-12-15",
@@ -537,7 +541,7 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-31"
   },
   "flectar/mail": {
     "first_seen": "2026-12-08",
@@ -689,7 +693,7 @@
   },
   "infiniflow/ragflow": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "jackwener/OpenCLI": {
     "first_seen": "2026-12-08",
@@ -789,7 +793,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -877,7 +881,7 @@
   },
   "obra/superpowers": {
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-19"
+    "last_seen": "2026-12-31"
   },
   "openai/codex-security": {
     "first_seen": "2026-11-12",
@@ -901,7 +905,7 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-31"
   },
   "openhackai/OpenHack": {
     "first_seen": "2026-12-21",
@@ -929,11 +933,15 @@
   },
   "pbakaus/impeccable": {
     "first_seen": "2026-10-25",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "php/php-src": {
     "first_seen": "2026-10-24",
     "last_seen": "2026-12-19"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31"
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-31",
@@ -1085,7 +1093,7 @@
   },
   "thisnick/agent-wechat": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-30"
+    "last_seen": "2026-12-31"
   },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
@@ -1093,7 +1101,7 @@
   },
   "togg53192-cmd/jailbreaks": {
     "first_seen": "2026-10-28",
-    "last_seen": "2026-11-02"
+    "last_seen": "2026-12-31"
   },
   "tokio-rs/topcoat": {
     "first_seen": "2026-11-11",
@@ -1169,7 +1177,7 @@
   },
   "yushui2022/Moltskin-Browser": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-31"
   },
   "zed-industries/gpui": {
     "first_seen": "2026-12-10",

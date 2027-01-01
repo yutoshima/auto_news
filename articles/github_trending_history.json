@@ -1,7 +1,7 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -141,7 +141,7 @@
   },
   "KeygraphHQ/shannon": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2027-01-01"
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
@@ -210,6 +210,10 @@
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-29"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01"
   },
   "OpenBMB/VoxCPM": {
     "first_seen": "2026-10-24",
@@ -431,6 +435,10 @@
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-01"
   },
+  "bytedance/deer-flow": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01"
+  },
   "cathrynlavery/diagram-design": {
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-03"
@@ -541,7 +549,7 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "flectar/mail": {
     "first_seen": "2026-12-08",
@@ -658,6 +666,10 @@
   "harry0703/MoneyPrinterTurbo": {
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-05"
+  },
+  "hatchet-dev/hatchet": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01"
   },
   "helm/helm": {
     "first_seen": "2026-12-09",
@@ -793,7 +805,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -905,7 +917,7 @@
   },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "openhackai/OpenHack": {
     "first_seen": "2026-12-21",
@@ -941,7 +953,7 @@
   },
   "physicsdolphin/nv-uefi-unlocker": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-31",
@@ -1045,7 +1057,7 @@
   },
   "shinyobjectz/raea": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30"
+    "last_seen": "2027-01-01"
   },
   "shiyu-coder/Kronos": {
     "first_seen": "2026-11-02",
@@ -1058,6 +1070,10 @@
   "solidjs/solid": {
     "first_seen": "2026-11-19",
     "last_seen": "2026-12-24"
+  },
+  "soxoj/maigret": {
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01"
   },
   "spotify/portal-ai-plugins": {
     "first_seen": "2026-11-04",

@@ -17,7 +17,7 @@
   },
   "AlexsJones/llmfit": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14"
+    "last_seen": "2027-01-02"
   },
   "Alishahryar1/free-claude-code": {
     "first_seen": "2026-11-13",
@@ -54,6 +54,10 @@
   "D4Vinci/Scrapling": {
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-06"
+  },
+  "DavidHDev/react-bits": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   },
   "DeanChensj/jiangshan-map": {
     "first_seen": "2026-11-17",
@@ -141,7 +145,11 @@
   },
   "KeygraphHQ/shannon": {
     "first_seen": "2026-12-14",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
+  },
+  "LadybirdBrowser/ladybird": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
@@ -177,7 +185,7 @@
   },
   "NVIDIA/SkillEvaluator": {
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-19"
+    "last_seen": "2027-01-02"
   },
   "NVIDIA/SkillSpector": {
     "first_seen": "2026-10-27",
@@ -213,7 +221,7 @@
   },
   "OpenBMB/MiniCPM-o": {
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "OpenBMB/VoxCPM": {
     "first_seen": "2026-10-24",
@@ -549,7 +557,7 @@
   },
   "firecrawl/firecrawl": {
     "first_seen": "2026-11-20",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "flectar/mail": {
     "first_seen": "2026-12-08",
@@ -651,6 +659,10 @@
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-29"
   },
+  "google/osv-scanner": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
   "google/skills": {
     "first_seen": "2026-11-06",
     "last_seen": "2026-12-25"
@@ -669,7 +681,7 @@
   },
   "hatchet-dev/hatchet": {
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "helm/helm": {
     "first_seen": "2026-12-09",
@@ -694,6 +706,10 @@
   "horizon-rust/horizon": {
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-17"
+  },
+  "huggingface/speech-to-speech": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   },
   "hyprwm/Hyprland": {
     "first_seen": "2026-11-02",
@@ -805,7 +821,7 @@
   },
   "mattpocock/skills": {
     "first_seen": "2026-10-31",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
@@ -953,7 +969,7 @@
   },
   "physicsdolphin/nv-uefi-unlocker": {
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-31",
@@ -1073,7 +1089,7 @@
   },
   "soxoj/maigret": {
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "spotify/portal-ai-plugins": {
     "first_seen": "2026-11-04",
@@ -1090,6 +1106,10 @@
   "symfony/symfony": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07"
+  },
+  "t8y2/motty": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   },
   "tailscale/tailcat": {
     "first_seen": "2026-11-14",
@@ -1145,7 +1165,7 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-09"
+    "last_seen": "2027-01-02"
   },
   "vercel-labs/agent-browser": {
     "first_seen": "2026-11-06",
